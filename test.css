@@ -1,0 +1,259 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.header{
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background-color: white;
+ }
+ .img1{
+     width: 70vw;
+    height: 15vh;
+    position: static;
+ }
+ .menu{
+     width: 100vw;
+     height: 7vh;
+     display: flex;
+     flex-direction: row;
+     background-color: rgb(84, 81, 81);
+     justify-content: center;
+     text-align: center;
+     z-index: 2;
+     position: sticky;
+     top: 15vh;
+ }
+ .menu a{
+     text-decoration: none;
+     color: inherit;
+ }
+ .m{
+     width: 11vw;
+     height: 4vh;
+     color: white;
+     align-content: center;
+     margin-top: 1vh;
+     margin-left: 5vw;
+     margin-right: 5vw;
+ }
+ .m:hover{
+     background-color: rgb(0, 0, 0,0.7);
+     border-radius: 2vh;
+     .n1{
+     display: block;
+     color: white;
+     background-color: rgb(0, 0, 0,0.7);
+     border-radius: 2vh;
+     position: absolute;
+     }
+     .n:hover{
+         background-color: rgb(84, 81, 81,0.7);
+     }
+ }
+
+ .n1{
+     display: none;
+ }
+
+ .n{
+     width: 11vw;
+     height: 4vh;
+     font-size: 0.9rem;
+ }
+
+.active{
+    background-color: rgb(0, 0, 0,0.35);
+    border-radius: 2vh;
+}
+
+.text{
+    text-align: center;
+    font-size: 1.7rem;
+    margin-top: 7vh;
+}
+
+.text h2{
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.models{
+    width: 100vw;
+    height: 40vh;
+    display: flex;
+    flex-direction: row;
+    margin-top: 8vh;
+    justify-content: center;
+    gap: 6vw;
+}
+
+.right{
+    width: 33vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.mod{
+    height: 9vh;
+    border: solid 0.3vh;
+    padding: 0.5vw;
+    border-radius: 1.2vh;
+}
+
+.mod:hover{
+    background-color: rgb(236, 229, 229);
+}
+
+.car_left{
+    border-radius: 1.2vh;
+    height: 40vh;
+}
+
+.detailes{
+    width: 100vw;
+    height: 90vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 13vh;
+}
+
+.car_form{
+    height: 40vh;
+}
+
+.form{
+    width: 47vw;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.f1{
+    display: flex;
+    flex-direction: column;
+    margin: 1vh;
+}
+
+button{
+    background-color: blue;
+    border-radius: 1.1vh;
+    width: 15vw;
+    height: 4vh;
+    color: white;
+    font-size: 1.5rem;
+    margin-top: 3vh;
+}
+
+.l{
+    width: 15vw;
+    height: 7vh;
+    font-size: 1.4rem;
+}
+
+.i{
+    width: 13vw;
+    height: 3vh;
+    background-color: rgb(236, 229, 229);
+    border-radius: 1.001vh;
+    border: none;
+}
+
+.f{
+    font-size: 1.1rem;
+    margin: 3vh;
+}
+
+.g{
+    font-size: 1.1rem;
+    margin: 3vh;
+}
+
+@media only screen and (max-width: 998px){
+    .form{
+        width: 40vw;
+    }
+
+    .detailes{
+        margin-right: 4vw;
+        width: 96vw;
+    }
+
+    .mod{
+        font-size: 0.9rem;       
+    }
+
+    .car_form{
+        height: 27vh;
+    }
+}
+
+@media only screen and (max-width: 768px){
+    .connect{
+        height: 6vh;
+    }
+
+    .text{
+        margin-top: 3vh;
+    }
+
+    .mod{
+        width: 94vw;
+        margin-right: 1vw;
+    }
+
+    .models{
+        display: flex;
+        flex-direction: column;
+        margin-top: 25vh;
+        width: 94vw;
+    }
+
+    .right{
+        width: 33vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1vh;
+    }
+
+    .car_form{
+        height: 17vh;
+    }
+
+    .detailes{
+        margin-right: 1vw;
+        width: 96vw;
+        margin-top: 23vh;
+    }
+
+    .car_left{
+        height: 36vh;
+        margin-right: 1vw;
+    }
+
+    .grid{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .i{
+        width: 28vw;
+    }
+
+    .l{
+        width: 25vw;
+    }
+}

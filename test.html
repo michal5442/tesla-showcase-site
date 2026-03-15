@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body dir="rtl">
+    <header class="header">
+        <img src="pictures/icon.png" class="img1" alt="לוגו Tesla">
+    </header>
+    <nav class="menu">
+        <a href="home.html"><div class="m home_page">דף הבית</div></a>
+        <a href="exhibition.html"><div class="m exhibition">תצוגה
+        <div class="n1">
+            <div class="n n2">model 3</div>
+            <div class="n n3">model s</div>
+            <div class="n n4">model y</div>
+            <div class="n n5">model x</div>
+        </div>
+        </div></a>
+        <a href="test.html"><div class="m connect active" aria-current="page">נסיעת מבחן</div></a>
+        <a href="about.html"><div class="m information">אודות</div></a>
+    </nav>
+
+    <main>
+    <section class="text">
+        <h1>תיאום נסיעה</h1>
+        <h2>וקבלו מענה לכל השאלות שלכם Tesla התנסו בטכנולוגיה של</h2>
+    </section>
+    <section class="models">
+        <div class="right">
+            <div class="mod a">
+                <div class="title">Model S</div>
+                <div class="expand">מכונית נוסעים יוקרתית לנסיעות למרחקים ארוכים, להאצה מהירה ולנוחות</div>
+            </div>
+            <div class="mod b">
+                <div class="title">Model 3</div>
+                <div class="expand">מכונית נוסעים ספורטיבית למשפחות, נסיעות וטיולים</div>
+            </div>
+            <div class="mod c">
+                <div class="title">Model x</div>
+                <div class="expand">רכב שטח יוקרתי לנוחות, אחסון ומקסימום טכנולוגיה</div>
+            </div>
+            <div class="mod d">
+                <div class="title">החדש Model Y</div>
+                <div class="expand">בגודל בינוני למשפחות, טיולים ובעל שטח מטען נוסף SUV</div>
+            </div>
+        </div>
+        <div class="left"><img src="pictures/Cybercab_79.jpg" class="car_left" alt="Tesla Cybercab"></div>
+    </section>
+    <section class="detailes">
+        <div class="form">
+            <h2>פרטי הנהג</h2>
+            <form>
+                <div class="grid">
+                    <div class=" a f1">
+                        <label for="f_name" class="l">שם פרטי</label>
+                        <input type="text" id="f_name" name="f_name" class="i" required minlength="2" maxlength="30" autocomplete="given-name">
+                    </div>
+                    <div class=" b f1">
+                        <label for="l_name" class="l">שם משפחה</label>
+                        <input type="text" id="l_name" name="l_name" class="i" required minlength="2" maxlength="30" autocomplete="family-name">
+                    </div>
+                    <div class="c f1">
+                        <label for="mail" class="l">כתובת דוא"ל</label>
+                        <input type="email" id="mail" name="mail" class="i" required autocomplete="email">
+                    </div>
+                    <div class="d f1">
+                        <label for="phone" class="l">מספר טלפון</label>
+                        <input type="tel" id="phone" name="phone" class="i" required pattern="[0-9]{9,10}" inputmode="numeric" autocomplete="tel">
+                    </div>
+                    <div class="e f1">
+                        <label for="zip" class="l">מיקוד</label>
+                        <input type="text" id="zip" name="zip" class="i" required pattern="[0-9]{5,7}" inputmode="numeric" autocomplete="postal-code">
+                    </div>
+            </div>
+                <div class="f">
+                    <input type="checkbox" id="information" name="information">
+                    <label for="information">מידע נוסף על מוצרי אנרגיה</label>
+                </div>
+                <div class="g">
+                    <input type="checkbox" id="information2" name="information2">
+                    <label for="information2"> לקבל עדכוני Tesla</label> 
+                </div>
+                <button name="sb" type="submit">אישור</button>
+            </form>
+        </div>
+        <div class="car"><img src="pictures/Model-S.webp"  class="car_form" alt="Tesla Model S"></div>
+    </section>
+    </main>
+</body>
+</html>

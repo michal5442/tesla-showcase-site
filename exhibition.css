@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.header{
+   width: 100vw;
+   height: 15vh;
+   display: flex;
+   justify-content: center;
+   position: sticky;
+   top: 0;
+   z-index: 3;
+   background-color: white;
+}
+.img1{
+    width: 70vw;
+   height: 15vh;
+   position: static;
+}
+.menu{
+    width: 100vw;
+    height: 7vh;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(84, 81, 81);
+    justify-content: center;
+    text-align: center;
+    z-index: 2;
+    position: sticky;
+    top: 15vh;
+}
+.menu a{
+    text-decoration: none;
+    color: inherit;
+}
+.m{
+    width: 11vw;
+    height: 4vh;
+    color: white;
+    align-content: center;
+    margin-top: 1vh;
+    margin-left: 5vw;
+    margin-right: 5vw;
+}
+.m:hover{
+    background-color: rgb(0, 0, 0,0.7);
+    border-radius: 2vh;
+    .n1{
+    display: block;
+    color: white;
+    background-color: rgb(0, 0, 0,0.7);
+    border-radius: 2vh;
+    position: absolute;
+    }
+    .n:hover{
+        background-color: rgb(84, 81, 81,0.7);
+    }
+}
+.connect:hover{
+    height: 6vh;
+}
+.n1{
+    display: none;
+}
+
+.n{
+    width: 11vw;
+    height: 4vh;
+    font-size: 0.9rem;
+}
+.active{
+    background-color: rgb(0, 0, 0,0.35);
+    border-radius: 2vh;
+}
+.pictures{
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 8vh;
+}
+.picture{
+    width: 45vw;
+    margin: 1vh;
+}
+img{
+    width: 45vw;
+    height: 20vh;
+}
+.picture:hover{
+    transform: scale(50%,50%);
+    transform: scale(1.2);
+    transition: 1s;
+
+}
+@media only screen and (min-width: 768px){
+    img{
+        height: 30vh;
+    }
+}
+@media only screen and (min-width: 998px){
+    .pictures{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+    .picture{
+        width: 23vw;
+    }
+    img{
+        width: 23vw;
+        height: 25vh;
+    }
+    .connect:hover{
+        height: 4vh;
+    }
+}
